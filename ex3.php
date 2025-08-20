@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+</head>
+<body>
+    <form action="resposta3.php" method="post">
+        <label>Usuário:</label>
+        <input type="text" name="usuario" required><br><br>
+
+        <label>Senha:</label>
+        <input type="password" name="senha" required><br><br>
+
+        <button type="submit">Entrar</button>
+    </form>
+</body>
+</html>
